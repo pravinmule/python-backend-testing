@@ -12,7 +12,7 @@ CORS(app)
 # REDIS CONFIG
 # =========================
 redis_client = redis.Redis(
-    host='test-xa0gbs.serverless.aps1.cache.amazonaws.com',
+    host='redis-xa0gbs.serverless.aps1.cache.amazonaws.com',
     port=6379,
     ssl=True,
     decode_responses=True,
@@ -33,7 +33,7 @@ db_write_config = {
 }
 
 db_read_config = {
-    'host': 'mydbinstance.cxwmiiao0lrn.ap-south-1.rds.amazonaws.com',
+    'host': 'replica.cxwmiiao0lrn.ap-south-1.rds.amazonaws.com',
     'user': 'admin',
     'password': 'admin123',
     'database': 'dev'
